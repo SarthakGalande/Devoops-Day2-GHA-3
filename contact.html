@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Alex Student</title>
+<meta name="description" content="Personal website of Alex Student: about me, projects and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Alex Student</a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html" aria-current="page">Contact</a></li>
+  </ul></nav>
+</div></header>
+<main class="wrap">
+
+<section>
+  <h2>Contact me</h2>
+  <p>Write a message below and your email app will open with it ready to send.</p>
+  <form id="contact-form">
+    <label>Your name <input name="name" required autocomplete="name"></label>
+    <label>Your email <input name="email" type="email" required autocomplete="email"></label>
+    <label>Message <textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Send message</button>
+    <p id="form-status" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><div class="wrap">&copy; <span id="year">2026</span> Alex Student. Built with plain HTML, CSS and JavaScript.</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
